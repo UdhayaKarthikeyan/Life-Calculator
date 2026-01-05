@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Welcome Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div id="formBox" class="card">
+    <h2>User Details</h2>
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="date" id="dob">
+    <button type="button" onclick="startApp()">Start</button>
+  </div>
+
+  <div id="countdownBox" class="warp hidden">
+    <div class="stars"></div>
+  </div>
+
+  <div id="mainBox" class="card hidden">
+    <h2 id="welcomeText"></h2>
+
+    <div class="ageBox">
+      <p id="age"></p>
+    </div>
+
+    <div class="calculator">
+      <input type="text" id="display" disabled>
+
+      <div class="buttons">
+        <button onclick="add('7')">7</button>
+        <button onclick="add('8')">8</button>
+        <button onclick="add('9')">9</button>
+        <button onclick="add('/')">÷</button>
+
+        <button onclick="add('4')">4</button>
+        <button onclick="add('5')">5</button>
+        <button onclick="add('6')">6</button>
+        <button onclick="add('*')">×</button>
+
+        <button onclick="add('1')">1</button>
+        <button onclick="add('2')">2</button>
+        <button onclick="add('3')">3</button>
+        <button onclick="add('-')">−</button>
+
+        <button onclick="add('0')">0</button>
+        <button onclick="clearDisplay()">C</button>
+        <button onclick="calculate()">=</button>
+        <button onclick="add('+')">+</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
